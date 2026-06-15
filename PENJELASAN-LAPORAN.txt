@@ -1,0 +1,24 @@
+SIPS PRO adalah aplikasi Sistem Informasi Pengarsipan Surat berbasis Laravel.
+Aplikasi ini dibuat untuk membantu proses pencatatan, penyimpanan, dan pencarian arsip surat masuk serta surat keluar.
+
+Teknologi yang digunakan:
+1. Laravel 11 sebagai framework backend.
+2. MySQL sebagai database.
+3. Blade Template untuk tampilan halaman.
+4. CSS custom untuk dashboard, sidebar, tabel, dan form.
+
+Fitur utama:
+1. Login admin untuk membatasi akses pengguna.
+2. Dashboard untuk menampilkan jumlah surat masuk, surat keluar, dan total surat.
+3. Menu surat masuk untuk mencatat dan mengunggah file surat masuk.
+4. Menu surat keluar untuk mencatat dan mengunggah file surat keluar.
+5. Fitur lihat detail surat.
+6. Fitur edit dan hapus surat.
+7. Fitur cetak/print data surat.
+
+Akun default:
+Email: admin@sipspro.test
+Password: admin123
+
+Alur sistem:
+Admin login ke sistem, kemudian masuk ke dashboard. Admin dapat memilih menu Surat Masuk atau Surat Keluar. Pada halaman tersebut admin dapat mengisi nomor surat, tanggal surat, asal/tujuan surat, perihal, keterangan, dan upload file surat. Data yang tersimpan akan tampil pada tabel dan dapat dilihat, diedit, dicetak, atau dihapus.
